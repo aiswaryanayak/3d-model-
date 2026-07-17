@@ -1,0 +1,6 @@
+export { default as AnimatedBackground } from './AnimatedBackground'
+export { default as Hero } from './Hero'
+export { default as GlassCard } from './GlassCard'
+export { default as FeatureCards } from './FeatureCards'
+export { default as PreviewSection } from './PreviewSection'
+export { default as FinalCTA } from './FinalCTA'
